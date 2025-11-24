@@ -1,0 +1,12 @@
+﻿/* footer.css - dotted boxes and footer layout */
+.site-footer{
+  background: linear-gradient(180deg,#e9f6ff 0%, #e1f2ff 100%);
+  padding:48px 20px;
+  margin-top:40px;
+  border-top:6px solid rgba(11,116,255,0.08);
+}
+.footer-inner{max-width:1200px;margin:0 auto;display:flex;gap:20px;align-items:flex-start;justify-content:space-between}
+.footer-box{background:rgba(255,255,255,0.35);padding:18px;border-radius:12px;border:4px dashed rgba(11,116,255,0.14);width:22%}
+.footer-box h4{margin:0 0 8px;color:#084a7a}
+.footer-center{width:28%;text-align:center}
+.footer-bottom{text-align:center;padding-top:18px;color:#0b4b6b;font-size:13px}

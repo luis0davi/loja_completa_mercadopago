@@ -1,0 +1,58 @@
+﻿<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Loja Completa</title>
+
+  <!-- CSS principal -->
+  <link rel="stylesheet" href="/css/style.css">
+
+  <!-- Google Fonts para visual moderno -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header shadow-sm">
+    <div class="container header-inner">
+      <h1 class="logo">🛒 Loja Completa</h1>
+
+      <nav class="nav-menu">
+        <a href="/">Início</a>
+        <a href="/admin.html">Admin</a>
+        <a href="/checkout.html" class="cart-link">
+          Carrinho <span class="cart-badge" id="cart-count">0</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- BANNER -->
+  <section class="hero">
+    <div class="container">
+      <h2>Bem-vindo à Loja Completa</h2>
+      <p>Produtos digitais, entrega automática, pagamento Mercado Pago.</p>
+    </div>
+  </section>
+
+  <!-- PRODUTOS -->
+  <main class="container">
+    <h3 class="section-title">Nossos Produtos</h3>
+    <section id="products" class="products-grid"></section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Loja Completa — pagamentos 100% seguros via Mercado Pago</p>
+    </div>
+  </footer>
+
+  <!-- JS -->
+  <script src="/js/storefront.js"></script>
+
+</body>
+</html>
